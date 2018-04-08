@@ -1,1 +1,1 @@
-[Entrevista corregida](grupo42.wiki/Entrega Entrevista Corregido.pdf)
+[Entrevista corregida](C:\Users\Mi-Pc\Documents\GitHub\grupo42.wiki)
