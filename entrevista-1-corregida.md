@@ -1,1 +1,1 @@
-[Entrevista corregida](https://github.com/parsius/grupo42/EntregaEntrevistaCorregido.pdf)
+[Entrevista corregida](https://github.com/parsius/grupo42/Entrega-Entrevista-Corregido.pdf)
