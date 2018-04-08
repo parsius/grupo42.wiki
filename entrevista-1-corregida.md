@@ -1,1 +1,1 @@
-[Entrevista corregida]([entrevista 1](files\grupo42.wiki\EntregaEntrevistaCorregida.pdf))
+[Entrevista corregida](files\grupo42.wiki\Entrega Entrevista Corregida.pdf)
