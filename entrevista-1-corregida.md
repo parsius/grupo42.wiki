@@ -1,1 +1,1 @@
-[Entrevista corregida](./files/entrevistas/entregaEntrevistaCorregido.pdf)
+[Entrevista corregida](./files/entrevistas/entregaEntrevistaCorregido)
