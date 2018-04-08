@@ -1,1 +1,1 @@
-[Entrevista corregida](https://grupo42.wiki\EntregaEntrevistaCorregida.pdf)
+[Entrevista corregida](https://grupo42.wiki\EntregaEntrevistaCorregido.pdf)
