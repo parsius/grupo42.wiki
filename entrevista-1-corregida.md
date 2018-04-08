@@ -1,1 +1,1 @@
-[Entrevista corregida](C:\Users\Mi-Pc\Documents\GitHub\grupo42.wiki\EntregaEntrevistaCorregida.pdf)
+[Entrevista corregida](\GitHub\grupo42.wiki\EntregaEntrevistaCorregida.pdf)
