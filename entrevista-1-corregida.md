@@ -1,1 +1,1 @@
-[Entrevista corregida](./files/entrevistas/entregaEntrevistaCorregido)
+[Entrevista corregida](./entregaEntrevistaCorregido)
