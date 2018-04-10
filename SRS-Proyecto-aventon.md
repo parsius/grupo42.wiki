@@ -1,1 +1,1 @@
-[SRS AVENTON](https://github.com/parsius/grupo42/wiki/files/srs)
+[SRS AVENTON](https://github.com/parsius/grupo42/wiki/files/srs/SRSparaEntrega.output)
