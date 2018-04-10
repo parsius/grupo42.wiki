@@ -1,0 +1,1 @@
+.\GitHub\grupo42.wiki\files\entrevistas
