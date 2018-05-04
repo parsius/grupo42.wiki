@@ -1,3 +1,3 @@
-[Entrevista corregida](./github/grupo42.wiki/files/Entrega-Entrevista-Corregido)
+[Entrevista corregida](./github/grupo42.wiki/files/entregaEntrevistaCorregido)
 
 .\GitHub\grupo42.wiki\files\entrevistas
